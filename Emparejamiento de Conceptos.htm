@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en" prefix="dc: http://purl.org/dc/elements/1.1/">
+<head><meta name="author" content="Created with Hot Potatoes by Half-Baked Software, registered to Bismarck."/><meta name="keywords" content="Hot Potatoes, Hot Potatoes, Half-Baked Software, Windows, University of Victoria"/>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+
+<meta name="dc:creator" content="Bismarck" />
+<meta name="dc:title" content="Emparejamiento de Conceptos" />
+<link rel="stylesheet" href="./css/Emparejamiento.css">
+<link rel="stylesheet" href="./css/progress.css">
+<script src="./js/progress.js"></script>
+
+
+
+<title>
+Emparejamiento de Conceptos
+</title>
+
+
+
+
+<script src="./js/Emparejamiento.js"></script>
+
+
+</head>
+
+<body onload="TimerStartUp()" id="TheBody" >
+
+<!-- BeginTopNavButtons -->
+
+
+<div class="NavButtonBar" id="TopNavBar">
+
+
+<button class="NavButton" onclick="history.back(); return false;">&lt;=</button>
+
+
+
+<button class="NavButton" onclick="location='index.htm'; return false;"> Index </button>
+
+
+
+<button class="NavButton" onclick="location='Ordena la Oración 1.htm'; return false;">=&gt;</button>
+
+
+</div>
+
+
+
+<!-- EndTopNavButtons -->
+
+<div class="Titles">
+	<h2 class="ExerciseTitle">Emparejamiento de Conceptos</h2>
+
+
+
+</div>
+
+<div id="InstructionsDiv" class="StdDiv">
+	<div id="Instructions"></div>
+</div>
+<div id="ContainerDiv">
+
+
+
+<div class="ExerciseContainer">
+
+<button id="CheckButton1" class="FuncButton" onclick="CheckAnswers()">&#160;Check&#160;</button>
+
+<div id="MatchDiv" style="text-align: center;">
+
+<table class="MatchTable">
+<tbody id="MatchItems">
+<tr><td id="L_0" class="LeftItem">Caja Negra</td>
+<td class="RightItem">
+<select onchange="JsonEx.AlignSelects(0)" id="R_0">
+<option value="-1">???</option>
+<option value="1" data-origPos="R_1">Evaluaci&#x00F3;n basada en la l&#x00F3;gica y estructura interna del c&#x00F3;digo.</option>
+<option value="4" data-origPos="R_4">Ejecuta pruebas</option>
+<option value="2" data-origPos="R_2">Marco que define los roles de pruebas en el desarrollo</option>
+<option value="0" data-origPos="R_0">Evaluaci&#x00F3;n basada solo en entradas y salidas funcionales.</option>
+<option value="5" data-origPos="R_5">Sirven para automatizar pruebas</option>
+<option value="3" data-origPos="R_3">M&#x00E9;todo complementario para detectar defectos sin ejecutar</option>
+<option value="6" data-origPos="R_6">Conjunto de entradas, condiciones de ejecuci&#x00F3;n y resultados esperados</option>
+</select>
+</td>
+<td> </td>
+</tr>
+<tr><td id="L_1" class="LeftItem">Caja Blanca</td>
+<td class="RightItem">
+<select onchange="JsonEx.AlignSelects(1)" id="R_1">
+<option value="-1">???</option>
+<option value="1" data-origPos="R_1">Evaluaci&#x00F3;n basada en la l&#x00F3;gica y estructura interna del c&#x00F3;digo.</option>
+<option value="4" data-origPos="R_4">Ejecuta pruebas</option>
+<option value="2" data-origPos="R_2">Marco que define los roles de pruebas en el desarrollo</option>
+<option value="0" data-origPos="R_0">Evaluaci&#x00F3;n basada solo en entradas y salidas funcionales.</option>
+<option value="5" data-origPos="R_5">Sirven para automatizar pruebas</option>
+<option value="3" data-origPos="R_3">M&#x00E9;todo complementario para detectar defectos sin ejecutar</option>
+<option value="6" data-origPos="R_6">Conjunto de entradas, condiciones de ejecuci&#x00F3;n y resultados esperados</option>
+</select>
+</td>
+<td> </td>
+</tr>
+<tr><td id="L_2" class="LeftItem">RUP</td>
+<td class="RightItem">
+<select onchange="JsonEx.AlignSelects(2)" id="R_2">
+<option value="-1">???</option>
+<option value="1" data-origPos="R_1">Evaluaci&#x00F3;n basada en la l&#x00F3;gica y estructura interna del c&#x00F3;digo.</option>
+<option value="4" data-origPos="R_4">Ejecuta pruebas</option>
+<option value="2" data-origPos="R_2">Marco que define los roles de pruebas en el desarrollo</option>
+<option value="0" data-origPos="R_0">Evaluaci&#x00F3;n basada solo en entradas y salidas funcionales.</option>
+<option value="5" data-origPos="R_5">Sirven para automatizar pruebas</option>
+<option value="3" data-origPos="R_3">M&#x00E9;todo complementario para detectar defectos sin ejecutar</option>
+<option value="6" data-origPos="R_6">Conjunto de entradas, condiciones de ejecuci&#x00F3;n y resultados esperados</option>
+</select>
+</td>
+<td> </td>
+</tr>
+<tr><td id="L_3" class="LeftItem">Pruebas Est&#x00E1;ticas</td>
+<td class="RightItem">
+<select onchange="JsonEx.AlignSelects(3)" id="R_3">
+<option value="-1">???</option>
+<option value="1" data-origPos="R_1">Evaluaci&#x00F3;n basada en la l&#x00F3;gica y estructura interna del c&#x00F3;digo.</option>
+<option value="4" data-origPos="R_4">Ejecuta pruebas</option>
+<option value="2" data-origPos="R_2">Marco que define los roles de pruebas en el desarrollo</option>
+<option value="0" data-origPos="R_0">Evaluaci&#x00F3;n basada solo en entradas y salidas funcionales.</option>
+<option value="5" data-origPos="R_5">Sirven para automatizar pruebas</option>
+<option value="3" data-origPos="R_3">M&#x00E9;todo complementario para detectar defectos sin ejecutar</option>
+<option value="6" data-origPos="R_6">Conjunto de entradas, condiciones de ejecuci&#x00F3;n y resultados esperados</option>
+</select>
+</td>
+<td> </td>
+</tr>
+<tr><td id="L_4" class="LeftItem">Tester</td>
+<td class="RightItem">
+<select onchange="JsonEx.AlignSelects(4)" id="R_4">
+<option value="-1">???</option>
+<option value="1" data-origPos="R_1">Evaluaci&#x00F3;n basada en la l&#x00F3;gica y estructura interna del c&#x00F3;digo.</option>
+<option value="4" data-origPos="R_4">Ejecuta pruebas</option>
+<option value="2" data-origPos="R_2">Marco que define los roles de pruebas en el desarrollo</option>
+<option value="0" data-origPos="R_0">Evaluaci&#x00F3;n basada solo en entradas y salidas funcionales.</option>
+<option value="5" data-origPos="R_5">Sirven para automatizar pruebas</option>
+<option value="3" data-origPos="R_3">M&#x00E9;todo complementario para detectar defectos sin ejecutar</option>
+<option value="6" data-origPos="R_6">Conjunto de entradas, condiciones de ejecuci&#x00F3;n y resultados esperados</option>
+</select>
+</td>
+<td> </td>
+</tr>
+<tr><td id="L_5" class="LeftItem">Herramientas</td>
+<td class="RightItem">
+<select onchange="JsonEx.AlignSelects(5)" id="R_5">
+<option value="-1">???</option>
+<option value="1" data-origPos="R_1">Evaluaci&#x00F3;n basada en la l&#x00F3;gica y estructura interna del c&#x00F3;digo.</option>
+<option value="4" data-origPos="R_4">Ejecuta pruebas</option>
+<option value="2" data-origPos="R_2">Marco que define los roles de pruebas en el desarrollo</option>
+<option value="0" data-origPos="R_0">Evaluaci&#x00F3;n basada solo en entradas y salidas funcionales.</option>
+<option value="5" data-origPos="R_5">Sirven para automatizar pruebas</option>
+<option value="3" data-origPos="R_3">M&#x00E9;todo complementario para detectar defectos sin ejecutar</option>
+<option value="6" data-origPos="R_6">Conjunto de entradas, condiciones de ejecuci&#x00F3;n y resultados esperados</option>
+</select>
+</td>
+<td> </td>
+</tr>
+<tr><td id="L_6" class="LeftItem">Caso de Prueba</td>
+<td class="RightItem">
+<select onchange="JsonEx.AlignSelects(6)" id="R_6">
+<option value="-1">???</option>
+<option value="1" data-origPos="R_1">Evaluaci&#x00F3;n basada en la l&#x00F3;gica y estructura interna del c&#x00F3;digo.</option>
+<option value="4" data-origPos="R_4">Ejecuta pruebas</option>
+<option value="2" data-origPos="R_2">Marco que define los roles de pruebas en el desarrollo</option>
+<option value="0" data-origPos="R_0">Evaluaci&#x00F3;n basada solo en entradas y salidas funcionales.</option>
+<option value="5" data-origPos="R_5">Sirven para automatizar pruebas</option>
+<option value="3" data-origPos="R_3">M&#x00E9;todo complementario para detectar defectos sin ejecutar</option>
+<option value="6" data-origPos="R_6">Conjunto de entradas, condiciones de ejecuci&#x00F3;n y resultados esperados</option>
+</select>
+</td>
+<td> </td>
+</tr>
+</tbody>
+</table>
+
+
+</div>
+
+<button id="CheckButton2" class="FuncButton" onclick="CheckAnswers()">&#160;Check&#160;</button>
+
+</div>
+
+</div>
+
+<div class="Feedback" id="FeedbackDiv">
+<div class="FeedbackText" id="FeedbackContent"></div>
+<button id="FeedbackOKButton" class="FuncButton" onclick="HideFeedback(); return false;">&#160;OK&#160;</button>
+</div>
+
+<!-- BeginBottomNavButtons -->
+
+
+<div class="NavButtonBar" id="BottomNavBar">
+
+
+<button class="NavButton" onclick="history.back(); return false;">&lt;=</button>
+
+
+
+<button class="NavButton" onclick="location='index.htm'; return false;"> Index </button>
+
+
+
+<button class="NavButton" onclick="location='Ordena la Oración 1.htm'; return false;">=&gt;</button>
+
+
+</div>
+
+
+
+<!-- EndBottomNavButtons -->
+
+<!-- BeginSubmissionForm -->
+
+<!-- EndSubmissionForm -->
+
+</body>
+
+</html>

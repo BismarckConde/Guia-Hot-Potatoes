@@ -1,0 +1,160 @@
+:root {
+    --main-blue: #1A3A94;
+    --action-blue: #3B82F6;
+    --industrial-gray: #4B5563;
+    --cloud-gray: #F3F4F6;
+    --pure-white: #FFFFFF;
+    --text-color: #1F2937;
+    --border-gray: #CBD5E1;
+    --shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--cloud-gray);
+    color: var(--text-color);
+    margin: 0;
+    padding: 20px;
+}
+
+.Titles {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.ExerciseTitle {
+    color: var(--main-blue);
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.ExerciseSubtitle {
+    color: var(--industrial-gray);
+}
+
+.StdDiv {
+    width: 80%;
+    margin: 0 auto 20px auto;
+    padding: 18px;
+    border-radius: 14px;
+    background-color: var(--pure-white);
+    border: 1px solid var(--border-gray);
+    text-align: center;
+}
+
+.ExerciseContainer {
+    width: 85%;
+    margin: auto;
+    padding: 22px;
+    background-color: var(--pure-white);
+    border-radius: 14px;
+    border: 1px solid var(--border-gray);
+    box-shadow: var(--shadow);
+}
+
+.MatchTable {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 12px;
+}
+
+.LeftItem {
+    background-color: var(--main-blue);
+    color: var(--pure-white);
+    padding: 12px;
+    border-radius: 8px 0 0 8px;
+    font-weight: bold;
+    width: 40%;
+}
+
+.RightItem {
+    background-color: var(--pure-white);
+    padding: 10px;
+    border-radius: 0 8px 8px 0;
+    border: 1px solid var(--border-gray);
+}
+
+select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid var(--border-gray);
+    font-family: inherit;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+select:focus {
+    outline: none;
+    border-color: var(--main-blue);
+    box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.15);
+}
+
+.FuncButton {
+    background-color: var(--action-blue);
+    color: var(--pure-white);
+    border: none;
+    padding: 12px 18px;
+    margin: 15px 5px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.FuncButton:hover {
+    background-color: var(--main-blue);
+    transform: translateY(-1px);
+}
+
+.NavButtonBar {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    background-color: var(--main-blue);
+    padding: 12px;
+    border-radius: 18px;
+}
+
+.NavButton {
+    background-color: transparent;
+    color: var(--pure-white);
+    border: 1px solid rgba(255,255,255,0.55);
+    padding: 8px 12px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.NavButton:hover {
+    background-color: rgba(255,255,255,0.16);
+}
+
+.Feedback {
+    display: none;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: var(--pure-white);
+    border: 2px solid var(--main-blue);
+    border-radius: 12px;
+    padding: 22px;
+    width: 320px;
+    text-align: center;
+    box-shadow: 0 8px 18px rgba(0,0,0,0.18);
+}
+
+.FeedbackText {
+    margin-bottom: 15px;
+    font-weight: 500;
+    color: var(--industrial-gray);
+}
+
+@media (max-width: 768px) {
+    .ExerciseContainer,
+    .StdDiv {
+        width: 95%;
+    }
+
+    .MatchTable {
+        font-size: 14px;
+    }
+}

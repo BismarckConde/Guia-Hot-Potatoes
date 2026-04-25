@@ -1,0 +1,133 @@
+:root {
+            --main-blue: #1A3A94;
+            --action-blue: #3B82F6;
+            --bg-gray: #F8FAFC;
+            --text-dark: #1E293B;
+            --pure-white: #FFFFFF;
+            --shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-gray);
+            color: var(--text-dark);
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        /* NAVBAR */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: var(--main-blue);
+            color: white;
+            padding: 1rem 5%;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: var(--shadow);
+        }
+
+        .nav-left {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .nav-left img {
+            width: 80px;
+            height: auto;
+            /* filter: brightness(0) invert(1); /* Si el logo es oscuro, esto lo hace blanco */
+        }
+
+        .nav-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+        }
+
+        .nav-right {
+            text-align: right;
+            font-size: 1.5rem;
+            opacity: 0.9;
+        }
+
+        /* CONTENIDO */
+        main {
+            padding: 40px 20px;
+            max-width: 600px;
+            margin: auto;
+        }
+
+        .header-section {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .header-section h2 {
+            font-size: 2rem;
+            color: var(--main-blue);
+            margin: 0;
+        }
+
+        /* LISTA DE ACTIVIDADES */
+        .activity-card {
+            background: var(--pure-white);
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: var(--shadow);
+        }
+
+        .index-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: grid;
+            gap: 12px;
+        }
+
+        .index-list a {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            text-decoration: none;
+            background-color: var(--bg-gray);
+            color: var(--main-blue);
+            padding: 16px 20px;
+            border-radius: 12px;
+            font-weight: 600;
+            border: 1px solid transparent;
+            transition: var(--transition);
+        }
+
+        .index-list a:hover {
+            background-color: var(--main-blue);
+            color: var(--pure-white);
+            transform: translateY(-2px);
+            border-color: var(--action-blue);
+        }
+
+        /* Icono decorativo con CSS */
+        .index-list a::after {
+            content: '→';
+            font-size: 1.2rem;
+            opacity: 0.5;
+        }
+
+        .index-list a:hover::after {
+            opacity: 1;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 600px) {
+            .navbar {
+                flex-direction: column;
+                gap: 10px;
+                text-align: center;
+            }
+            .nav-right {
+                text-align: center;
+            }
+        }
