@@ -23,7 +23,7 @@
             align-items: center;
             background-color: var(--main-blue);
             color: white;
-            padding: 1rem 5%;
+            padding: 10px 5%;
             position: sticky;
             top: 0;
             z-index: 1000;
@@ -107,6 +107,11 @@
             color: var(--pure-white);
             transform: translateY(-2px);
             border-color: var(--action-blue);
+        }
+
+        .progress-actions {
+            text-align: center;
+            margin: 20px;
         }
 
         /* Icono decorativo con CSS */
