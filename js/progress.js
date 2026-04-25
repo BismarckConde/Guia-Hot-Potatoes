@@ -77,6 +77,11 @@ var HotPotatoesProgress = (function () {
         renderProgress();
     }
 
+    function resetProgress() {
+        localStorage.removeItem(STORAGE_KEY);
+        renderProgress();
+    }
+
     function markExerciseCompleted(exerciseId) {
         if (!exerciseId) {
             return;
@@ -95,6 +100,10 @@ var HotPotatoesProgress = (function () {
             return;
         }
         renderBar();
+        var resetButton = document.getElementById('ResetProgressButton');
+        if (resetButton) {
+            resetButton.addEventListener('click', resetProgress);
+        }
     }
 
     return {

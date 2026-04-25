@@ -46,6 +46,30 @@
     text-align: right;
 }
 
+#ResetProgressButton {
+    margin: 0 auto;
+    margin-top: 16px;
+    display: block;
+    padding: 10px 18px;
+    border: 1px solid #3b82f6;
+    background: #ffffff;
+    color: #1f2937;
+    border-radius: 999px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.25s ease, color 0.25s ease, transform 0.15s ease;
+}
+
+#ResetProgressButton:hover {
+    background-color: #3b82f6;
+    color: white;
+    transform: translateY(-1px);
+}
+
+#ResetProgressButton:active {
+    transform: translateY(0);
+}
+
 #GeneralProgressComplete {
     color: #059669;
     font-weight: 700;
